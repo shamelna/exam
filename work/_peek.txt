@@ -1,0 +1,10 @@
+const exams = [
+      {
+        id: 1,
+        title: "Mock Exam 1",
+        description: "60 questions covering Define, Measure and Control — aligned to the IASSC Yellow Belt Body of Knowledge.",
+        questions: [
+          // Define (1–20)
+          { q:"What does DMAIC stand for?", options:["Define, Measure, Analyze, Implement, Control","Define, Measure, Analyze, Improve, Control","Design, Measure, Analyze, Improve, Create","Define, Monitor, Analyze, Improve, Control"], correct:1, phase:"Define" },
+          { q:"VOC stands for:", options:["Velocity of Commerce","Voice of the Company","Voice of the Customer","Variation of the Concept"], correct:2, phase:"Define" },
+          { q:"CTQ stands for:", options:["Critical to Quality","Customer to Quality","Cost to Quality","Control to Qual

@@ -1,0 +1,2162 @@
+[
+ {
+  "exam": 1,
+  "q": "What does DMAIC stand for?",
+  "opts": [
+   "Define, Measure, Analyze, Implement, Control",
+   "Define, Measure, Analyze, Improve, Control",
+   "Design, Measure, Analyze, Improve, Create",
+   "Define, Monitor, Analyze, Improve, Control"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 1,
+  "q": "VOC stands for:",
+  "opts": [
+   "Velocity of Commerce",
+   "Voice of the Company",
+   "Voice of the Customer",
+   "Variation of the Concept"
+  ],
+  "correct": 2,
+  "phase": "Define"
+ },
+ {
+  "exam": 1,
+  "q": "CTQ stands for:",
+  "opts": [
+   "Critical to Quality",
+   "Customer to Quality",
+   "Cost to Quality",
+   "Control to Quality"
+  ],
+  "correct": 0,
+  "phase": "Define"
+ },
+ {
+  "exam": 1,
+  "q": "Which symbol is used in process mapping to represent a decision point?",
+  "opts": [
+   "Rectangle",
+   "Diamond",
+   "Circle",
+   "Parallelogram"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 1,
+  "q": "COPQ stands for:",
+  "opts": [
+   "Cost of Process Quality",
+   "Cost of Poor Quality",
+   "Control of Process Quality",
+   "Capability of Product Quality"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 1,
+  "q": "The four categories of COPQ are:",
+  "opts": [
+   "Internal, External, Prevention, Detection",
+   "Internal, External, Correction, Appraisal",
+   "Internal, External, Prevention, Appraisal",
+   "Prevention, Detection, Correction, Analysis"
+  ],
+  "correct": 2,
+  "phase": "Define"
+ },
+ {
+  "exam": 1,
+  "q": "What are the two main types of customers?",
+  "opts": [
+   "Primary and Secondary",
+   "Internal and External",
+   "Direct and Indirect",
+   "Local and Global"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 1,
+  "q": "A high-level process map is created during which DMAIC phase?",
+  "opts": [
+   "Define",
+   "Measure",
+   "Analyze",
+   "Improve"
+  ],
+  "correct": 0,
+  "phase": "Define"
+ },
+ {
+  "exam": 1,
+  "q": "Which of the following is NOT a component of a Project Charter?",
+  "opts": [
+   "Problem Statement",
+   "Primary Metric",
+   "Control Charts",
+   "Objective"
+  ],
+  "correct": 2,
+  "phase": "Define"
+ },
+ {
+  "exam": 1,
+  "q": "VOB stands for:",
+  "opts": [
+   "Voice of the Boss",
+   "Voice of the Business",
+   "Value of the Business",
+   "Vision of the Business"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 1,
+  "q": "SIPOC stands for:",
+  "opts": [
+   "Suppliers, Inputs, Process, Outputs, Customers",
+   "Systems, Inputs, Process, Outputs, Controls",
+   "Suppliers, Inventory, Process, Outputs, Customers",
+   "Systems, Inputs, Problems, Outputs, Customers"
+  ],
+  "correct": 0,
+  "phase": "Define"
+ },
+ {
+  "exam": 1,
+  "q": "The Champion's role in a Six Sigma project includes:",
+  "opts": [
+   "Conducting statistical analysis",
+   "Providing resources and removing roadblocks",
+   "Creating process maps",
+   "Collecting all project data"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 1,
+  "q": "Tangible COPQ costs typically range from what percent of sales revenue?",
+  "opts": [
+   "1–3%",
+   "4–10%",
+   "15–20%",
+   "30–40%"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 1,
+  "q": "Which of the following is an example of External COPQ?",
+  "opts": [
+   "Inspection costs",
+   "Quarantined inventory",
+   "Warranty costs",
+   "Quality control department costs"
+  ],
+  "correct": 2,
+  "phase": "Define"
+ },
+ {
+  "exam": 1,
+  "q": "The goal of Six Sigma is to focus on:",
+  "opts": [
+   "The trivial many",
+   "The vital few",
+   "All variables equally",
+   "Only cost reduction"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 1,
+  "q": "MSA stands for:",
+  "opts": [
+   "Measurement System Analysis",
+   "Mean Standard Assessment",
+   "Multiple Sample Analysis",
+   "Measure, Stabilize, Analyze"
+  ],
+  "correct": 0,
+  "phase": "Measure"
+ },
+ {
+  "exam": 1,
+  "q": "In MSA, what does repeatability refer to?",
+  "opts": [
+   "Variation between operators",
+   "Variation within the same operator",
+   "Variation over time",
+   "Variation between samples"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 1,
+  "q": "Reproducibility in MSA refers to:",
+  "opts": [
+   "Variation within the same operator",
+   "Variation between different operators",
+   "Variation in the equipment",
+   "Variation in the sample"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 1,
+  "q": "What are the two types of data?",
+  "opts": [
+   "Good and Bad",
+   "Continuous and Discrete",
+   "Attribute and Variable",
+   "Both B and C"
+  ],
+  "correct": 3,
+  "phase": "Measure"
+ },
+ {
+  "exam": 1,
+  "q": "Which type of data is measured on a scale?",
+  "opts": [
+   "Attribute data",
+   "Discrete data",
+   "Continuous data",
+   "Nominal data"
+  ],
+  "correct": 2,
+  "phase": "Measure"
+ },
+ {
+  "exam": 1,
+  "q": "Ordinal data is a type of:",
+  "opts": [
+   "Continuous data",
+   "Attribute data",
+   "Variable data",
+   "Ratio data"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 1,
+  "q": "The FMEA tool is used to:",
+  "opts": [
+   "Map processes",
+   "Identify potential failure modes",
+   "Calculate process capability",
+   "Measure customer satisfaction"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 1,
+  "q": "In FMEA, RPN stands for:",
+  "opts": [
+   "Risk Priority Number",
+   "Relative Process Number",
+   "Risk Process Notation",
+   "Repeatability Priority Number"
+  ],
+  "correct": 0,
+  "phase": "Measure"
+ },
+ {
+  "exam": 1,
+  "q": "RPN is calculated by multiplying:",
+  "opts": [
+   "Severity × Occurrence",
+   "Severity × Detection",
+   "Severity × Occurrence × Detection",
+   "Occurrence × Detection"
+  ],
+  "correct": 2,
+  "phase": "Measure"
+ },
+ {
+  "exam": 1,
+  "q": "What does X-Y Matrix help identify?",
+  "opts": [
+   "Customer requirements",
+   "The relationship between inputs (X's) and outputs (Y's)",
+   "Process capability",
+   "Statistical significance"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 1,
+  "q": "Cp and Cpk are:",
+  "opts": [
+   "Control chart limits",
+   "Process capability indices",
+   "Types of variation",
+   "Measurement tools"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 1,
+  "q": "What is the main difference between Cp and Cpk?",
+  "opts": [
+   "Cp measures short-term capability, Cpk measures long-term",
+   "Cp considers process centering, Cpk does not",
+   "Cpk considers process centering, Cp does not",
+   "There is no difference"
+  ],
+  "correct": 2,
+  "phase": "Measure"
+ },
+ {
+  "exam": 1,
+  "q": "A process is considered capable when Cpk is:",
+  "opts": [
+   "Less than 1.0",
+   "Equal to 1.0",
+   "Greater than or equal to 1.33",
+   "Greater than or equal to 2.0"
+  ],
+  "correct": 2,
+  "phase": "Measure"
+ },
+ {
+  "exam": 1,
+  "q": "LSL and USL stand for:",
+  "opts": [
+   "Lower Sigma Level and Upper Sigma Level",
+   "Lower Specification Limit and Upper Specification Limit",
+   "Lower Sample Limit and Upper Sample Limit",
+   "Lower Standard Limit and Upper Standard Limit"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 1,
+  "q": "A stable process means:",
+  "opts": [
+   "The process has no variation",
+   "The process is predictable over time",
+   "The process meets all specifications",
+   "The process has high capability"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 1,
+  "q": "The primary goal of the Analyze phase is to:",
+  "opts": [
+   "Collect data",
+   "Implement solutions",
+   "Identify root causes",
+   "Create control plans"
+  ],
+  "correct": 2,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 1,
+  "q": "A Fishbone diagram is also known as:",
+  "opts": [
+   "Pareto chart",
+   "Cause and Effect diagram",
+   "Control chart",
+   "Histogram"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 1,
+  "q": "The main categories in a Fishbone diagram typically include:",
+  "opts": [
+   "Cost, Quality, Time, Scope",
+   "Man, Machine, Method, Material, Measurement, Environment",
+   "Define, Measure, Analyze, Improve, Control",
+   "Plan, Do, Check, Act"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 1,
+  "q": "What does the Pareto Principle state?",
+  "opts": [
+   "50% of problems come from 50% of causes",
+   "80% of problems come from 20% of causes",
+   "20% of problems come from 80% of causes",
+   "All causes contribute equally"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 1,
+  "q": "A Pareto chart is:",
+  "opts": [
+   "A line graph showing trends",
+   "A bar chart with bars arranged in descending order",
+   "A pie chart showing percentages",
+   "A scatter plot showing correlation"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 1,
+  "q": "The mean is:",
+  "opts": [
+   "The most frequently occurring value",
+   "The middle value when data is sorted",
+   "The arithmetic average",
+   "The range of values"
+  ],
+  "correct": 2,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 1,
+  "q": "The median is:",
+  "opts": [
+   "The arithmetic average",
+   "The middle value when data is sorted",
+   "The most frequently occurring value",
+   "The difference between highest and lowest values"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 1,
+  "q": "The mode is:",
+  "opts": [
+   "The arithmetic average",
+   "The middle value",
+   "The most frequently occurring value",
+   "The standard deviation"
+  ],
+  "correct": 2,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 1,
+  "q": "Standard deviation measures:",
+  "opts": [
+   "Central tendency",
+   "Variation or spread of data",
+   "The average value",
+   "Process capability"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 1,
+  "q": "A histogram displays:",
+  "opts": [
+   "Data over time",
+   "The relationship between two variables",
+   "The frequency distribution of data",
+   "Process stability"
+  ],
+  "correct": 2,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 1,
+  "q": "A scatter diagram is used to:",
+  "opts": [
+   "Show data over time",
+   "Show the relationship between two variables",
+   "Show frequency distribution",
+   "Show process control"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 1,
+  "q": "Correlation measures:",
+  "opts": [
+   "Causation between variables",
+   "The strength of relationship between two variables",
+   "Process capability",
+   "Time trends"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 1,
+  "q": "A correlation coefficient of +1 indicates:",
+  "opts": [
+   "No correlation",
+   "Perfect negative correlation",
+   "Perfect positive correlation",
+   "Weak correlation"
+  ],
+  "correct": 2,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 1,
+  "q": "Statistical significance is typically determined using:",
+  "opts": [
+   "P-value",
+   "Mean",
+   "Median",
+   "Mode"
+  ],
+  "correct": 0,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 1,
+  "q": "A p-value less than 0.05 typically indicates:",
+  "opts": [
+   "No statistical significance",
+   "Statistical significance",
+   "Perfect correlation",
+   "Process capability"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 1,
+  "q": "The Improve phase focuses on:",
+  "opts": [
+   "Identifying root causes",
+   "Collecting baseline data",
+   "Developing and implementing solutions",
+   "Creating measurement systems"
+  ],
+  "correct": 2,
+  "phase": "Improve"
+ },
+ {
+  "exam": 1,
+  "q": "Brainstorming is used to:",
+  "opts": [
+   "Calculate statistics",
+   "Generate ideas and solutions",
+   "Measure process capability",
+   "Control processes"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 1,
+  "q": "Pilot testing is important because it:",
+  "opts": [
+   "Eliminates all risk",
+   "Reduces cost of full implementation",
+   "Tests solutions on a small scale before full implementation",
+   "Is required by IASSC"
+  ],
+  "correct": 2,
+  "phase": "Improve"
+ },
+ {
+  "exam": 1,
+  "q": "What does Kaizen mean?",
+  "opts": [
+   "Continuous improvement",
+   "Quality control",
+   "Process mapping",
+   "Statistical analysis"
+  ],
+  "correct": 0,
+  "phase": "Improve"
+ },
+ {
+  "exam": 1,
+  "q": "Poka-Yoke means:",
+  "opts": [
+   "Process improvement",
+   "Mistake proofing",
+   "Quality assurance",
+   "Cost reduction"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 1,
+  "q": "A solution that eliminates the root cause is:",
+  "opts": [
+   "Corrective action",
+   "Preventive action",
+   "Detective action",
+   "Reactive action"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 1,
+  "q": "Cost-benefit analysis is used to:",
+  "opts": [
+   "Identify root causes",
+   "Evaluate the financial impact of solutions",
+   "Measure process capability",
+   "Create control charts"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 1,
+  "q": "Quick wins are:",
+  "opts": [
+   "Long-term strategic improvements",
+   "Simple, fast improvements with immediate impact",
+   "Expensive solutions",
+   "Complex statistical solutions"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 1,
+  "q": "The purpose of the Control phase is to:",
+  "opts": [
+   "Identify problems",
+   "Analyse root causes",
+   "Sustain improvements",
+   "Collect data"
+  ],
+  "correct": 2,
+  "phase": "Control"
+ },
+ {
+  "exam": 1,
+  "q": "A Control Plan includes:",
+  "opts": [
+   "Problem statement",
+   "Monitoring methods and reaction plans",
+   "Project charter",
+   "Cost-benefit analysis"
+  ],
+  "correct": 1,
+  "phase": "Control"
+ },
+ {
+  "exam": 1,
+  "q": "Control charts are used to:",
+  "opts": [
+   "Monitor process stability over time",
+   "Calculate process capability",
+   "Identify root causes",
+   "Brainstorm solutions"
+  ],
+  "correct": 0,
+  "phase": "Control"
+ },
+ {
+  "exam": 1,
+  "q": "How many elements of waste does Lean identify?",
+  "opts": [
+   "3",
+   "5",
+   "7",
+   "9"
+  ],
+  "correct": 2,
+  "phase": "Control"
+ },
+ {
+  "exam": 1,
+  "q": "The 7 wastes of Lean include:",
+  "opts": [
+   "Overproduction, Waiting, Transportation, Over-processing, Inventory, Motion, Defects",
+   "Time, Cost, Quality, Scope, Risk, Resources, Communication",
+   "People, Process, Technology, Data, Strategy, Culture, Leadership",
+   "Define, Measure, Analyze, Improve, Control, Sustain, Optimize"
+  ],
+  "correct": 0,
+  "phase": "Control"
+ },
+ {
+  "exam": 1,
+  "q": "The 5S methodology includes:",
+  "opts": [
+   "Sort, Set in Order, Shine, Standardize, Sustain",
+   "Safety, Security, Systems, Standards, Support",
+   "Start, Stop, Study, Standardize, Sustain",
+   "Scope, Schedule, Staff, Strategy, Success"
+  ],
+  "correct": 0,
+  "phase": "Control"
+ },
+ {
+  "exam": 1,
+  "q": "Visual Factory means:",
+  "opts": [
+   "A factory that produces visual products",
+   "Making work flow issues quickly noticeable",
+   "Using video surveillance",
+   "Creating process maps"
+  ],
+  "correct": 1,
+  "phase": "Control"
+ },
+ {
+  "exam": 2,
+  "q": "What is the primary purpose of the Define phase?\", phase:\"Define",
+  "opts": [
+   "To implement solutions",
+   "To understand and define the problem",
+   "To collect data",
+   "To analyse root causes"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 2,
+  "q": "A Project Charter includes all of the following EXCEPT:\", phase:\"Define",
+  "opts": [
+   "Problem Statement",
+   "Solution implementation steps",
+   "Primary and Secondary Metrics",
+   "Business Case"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 2,
+  "q": "Who is responsible for removing roadblocks and providing resources for a Six Sigma project?\", phase:\"Define",
+  "opts": [
+   "Green Belt",
+   "Black Belt",
+   "Champion",
+   "Yellow Belt"
+  ],
+  "correct": 2,
+  "phase": "Define"
+ },
+ {
+  "exam": 2,
+  "q": "Which tool provides a high-level view of a process including Suppliers, Inputs, Process, Outputs, and Customers?\", phase:\"Define",
+  "opts": [
+   "FMEA",
+   "SIPOC",
+   "Fishbone Diagram",
+   "Control Chart"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 2,
+  "q": "The Business Case in a project charter should include:\", phase:\"Define",
+  "opts": [
+   "Only financial benefits",
+   "The rationale and expected benefits of the project",
+   "Technical specifications",
+   "Control plan details"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 2,
+  "q": "Which of the following best describes Voice of the Employee (VOE)?\", phase:\"Define",
+  "opts": [
+   "Employee complaints",
+   "Process-driven needs of employees",
+   "Salary requirements",
+   "Training schedules"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 2,
+  "q": "Intangible COPQ costs typically range from:\", phase:\"Define",
+  "opts": [
+   "1–5% of sales",
+   "5–10% of sales",
+   "10–15% of sales",
+   "20–35% of sales"
+  ],
+  "correct": 3,
+  "phase": "Define"
+ },
+ {
+  "exam": 2,
+  "q": "Which is an example of Internal COPQ?\", phase:\"Define",
+  "opts": [
+   "Warranty claims",
+   "Customer complaints",
+   "Inspection costs",
+   "Product recalls"
+  ],
+  "correct": 2,
+  "phase": "Define"
+ },
+ {
+  "exam": 2,
+  "q": "The relationship between processes creating a Value Chain is comprised of:\", phase:\"Define",
+  "opts": [
+   "Suppliers and customers only",
+   "Suppliers and receivers of process outputs",
+   "External customers only",
+   "Internal customers only"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 2,
+  "q": "A rectangle in a process map represents:\", phase:\"Define",
+  "opts": [
+   "A decision point",
+   "A process step",
+   "The start or end",
+   "An input or output"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 2,
+  "q": "Y = f(X) means:\", phase:\"Define",
+  "opts": [
+   "X is a function of Y",
+   "Y (output) is a function of X (inputs)",
+   "Y and X are independent",
+   "X causes Y to fail"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 2,
+  "q": "The vital few refers to:\", phase:\"Define",
+  "opts": [
+   "The small number of variables that have the greatest impact",
+   "All variables in a process",
+   "The least important variables",
+   "Variables that are easy to measure"
+  ],
+  "correct": 0,
+  "phase": "Define"
+ },
+ {
+  "exam": 2,
+  "q": "A Master Black Belt's primary role is:\", phase:\"Define",
+  "opts": [
+   "Working on projects full-time",
+   "Providing technical expertise and mentoring",
+   "Managing the business",
+   "Collecting data"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 2,
+  "q": "Which of the following is a Prevention cost in COPQ?\", phase:\"Define",
+  "opts": [
+   "Warranty",
+   "Rework",
+   "Error proofing devices",
+   "Customer complaints"
+  ],
+  "correct": 2,
+  "phase": "Define"
+ },
+ {
+  "exam": 2,
+  "q": "Appraisal costs in COPQ include:\", phase:\"Define",
+  "opts": [
+   "Training programmes",
+   "Product inspection and auditing",
+   "Scrap and rework",
+   "Lost sales"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 2,
+  "q": "The primary objective of the Measure phase is to:\", phase:\"Measure",
+  "opts": [
+   "Implement solutions",
+   "Understand current process performance",
+   "Identify root causes",
+   "Create control plans"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 2,
+  "q": "What does Gage R&R assess?\", phase:\"Measure",
+  "opts": [
+   "Process capability",
+   "Measurement system variation",
+   "Root causes",
+   "Customer satisfaction"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 2,
+  "q": "In a measurement system, if Kappa equals 0, it indicates:\", phase:\"Measure",
+  "opts": [
+   "Excellent measurement system",
+   "Poor measurement system",
+   "Perfect measurement system",
+   "No conclusion can be drawn"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 2,
+  "q": "Attribute data includes:\", phase:\"Measure",
+  "opts": [
+   "Height, weight, temperature",
+   "Pass/fail, yes/no, good/bad",
+   "Time measurements",
+   "Continuous measurements"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 2,
+  "q": "Nominal data is characterised by:\", phase:\"Measure",
+  "opts": [
+   "Natural ordering",
+   "Categories without natural ordering",
+   "Measurable differences",
+   "Ratio properties"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 2,
+  "q": "Interval data:\", phase:\"Measure",
+  "opts": [
+   "Has a true zero point",
+   "Can be ordered and has meaningful differences",
+   "Is the same as nominal data",
+   "Cannot be measured"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 2,
+  "q": "Ratio data:\", phase:\"Measure",
+  "opts": [
+   "Has no true zero point",
+   "Has a true zero and meaningful ratios",
+   "Is categorical only",
+   "Cannot be ranked"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 2,
+  "q": "A detailed process map is created during which phase?\", phase:\"Measure",
+  "opts": [
+   "Define",
+   "Measure",
+   "Analyse",
+   "Control"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 2,
+  "q": "Process Sigma Level estimates:\", phase:\"Measure",
+  "opts": [
+   "The cost of the process",
+   "The capability and defect rate of the process",
+   "The time required for the process",
+   "The number of operators needed"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 2,
+  "q": "Cp considers:\", phase:\"Measure",
+  "opts": [
+   "Process centering",
+   "Only process spread",
+   "Both centering and spread",
+   "Time variation"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 2,
+  "q": "If Cpk is less than 1.0, the process is:\", phase:\"Measure",
+  "opts": [
+   "Capable",
+   "Not capable",
+   "Perfect",
+   "Under control"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 2,
+  "q": "PPM stands for:\", phase:\"Measure",
+  "opts": [
+   "Process Performance Measure",
+   "Parts Per Million",
+   "Process Priority Matrix",
+   "Performance Per Metric"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 2,
+  "q": "DPU stands for:\", phase:\"Measure",
+  "opts": [
+   "Defects Per Unit",
+   "Data Processing Unit",
+   "Define, Process, Understand",
+   "Days Per Unit"
+  ],
+  "correct": 0,
+  "phase": "Measure"
+ },
+ {
+  "exam": 2,
+  "q": "DPMO stands for:\", phase:\"Measure",
+  "opts": [
+   "Defects Per Million Orders",
+   "Defects Per Million Opportunities",
+   "Data Points for Measurement Operations",
+   "Define, Process, Measure, Operate"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 2,
+  "q": "A process that has special cause variation is:\", phase:\"Measure",
+  "opts": [
+   "Stable",
+   "Unstable",
+   "Capable",
+   "Perfect"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 2,
+  "q": "Root cause analysis aims to:\", phase:\"Analyze",
+  "opts": [
+   "Find symptoms of problems",
+   "Identify the fundamental reason for a problem",
+   "Implement solutions",
+   "Create control charts"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 2,
+  "q": "The 5 Whys technique is used to:\", phase:\"Analyze",
+  "opts": [
+   "Generate solutions",
+   "Dig deeper into root causes",
+   "Measure process capability",
+   "Create process maps"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 2,
+  "q": "In hypothesis testing, the null hypothesis typically states:\", phase:\"Analyze",
+  "opts": [
+   "There is a significant difference",
+   "There is no significant difference",
+   "The process is capable",
+   "The solution will work"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 2,
+  "q": "Type I error occurs when:\", phase:\"Analyze",
+  "opts": [
+   "We reject a true null hypothesis",
+   "We accept a false null hypothesis",
+   "We collect wrong data",
+   "We measure incorrectly"
+  ],
+  "correct": 0,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 2,
+  "q": "Type II error occurs when:\", phase:\"Analyze",
+  "opts": [
+   "We reject a true null hypothesis",
+   "We fail to reject a false null hypothesis",
+   "We use wrong tools",
+   "We analyse incorrectly"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 2,
+  "q": "Range is calculated as:\", phase:\"Analyze",
+  "opts": [
+   "Maximum value × Minimum value",
+   "Maximum value + Minimum value",
+   "Maximum value − Minimum value",
+   "Maximum value / Minimum value"
+  ],
+  "correct": 2,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 2,
+  "q": "Variance is:\", phase:\"Analyze",
+  "opts": [
+   "The square root of standard deviation",
+   "The square of standard deviation",
+   "The same as range",
+   "The same as mean"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 2,
+  "q": "A box plot displays:\", phase:\"Analyze",
+  "opts": [
+   "Median, quartiles, and outliers",
+   "Only the mean",
+   "Only frequency distribution",
+   "Process over time"
+  ],
+  "correct": 0,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 2,
+  "q": "Normal distribution is:\", phase:\"Analyze",
+  "opts": [
+   "Skewed to the left",
+   "Skewed to the right",
+   "Bell-shaped and symmetrical",
+   "Flat and uniform"
+  ],
+  "correct": 2,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 2,
+  "q": "The Central Limit Theorem states that:\", phase:\"Analyze",
+  "opts": [
+   "All data is normally distributed",
+   "Sample means tend toward normal distribution",
+   "Processes are always stable",
+   "Variation can be eliminated"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 2,
+  "q": "Stratification is used to:\", phase:\"Analyze",
+  "opts": [
+   "Combine all data together",
+   "Separate data into meaningful groups",
+   "Calculate averages",
+   "Create control limits"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 2,
+  "q": "A correlation coefficient of −0.9 indicates:\", phase:\"Analyze",
+  "opts": [
+   "Weak positive correlation",
+   "Strong positive correlation",
+   "Strong negative correlation",
+   "No correlation"
+  ],
+  "correct": 2,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 2,
+  "q": "Correlation does NOT imply:\", phase:\"Analyze",
+  "opts": [
+   "Relationship",
+   "Causation",
+   "Association",
+   "Pattern"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 2,
+  "q": "ANOVA is used to:\", phase:\"Analyze",
+  "opts": [
+   "Compare means of two or more groups",
+   "Calculate standard deviation",
+   "Create process maps",
+   "Measure customer satisfaction"
+  ],
+  "correct": 0,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 2,
+  "q": "Chi-square test is used for:\", phase:\"Analyze",
+  "opts": [
+   "Continuous data analysis",
+   "Categorical data analysis",
+   "Time series analysis",
+   "Process capability"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 2,
+  "q": "Design of Experiments (DOE) is used to:\", phase:\"Improve",
+  "opts": [
+   "Draw process maps",
+   "Systematically test multiple variables",
+   "Calculate Cpk",
+   "Create control plans"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 2,
+  "q": "Benchmarking involves:\", phase:\"Improve",
+  "opts": [
+   "Setting lower standards",
+   "Comparing performance to best practices",
+   "Ignoring competitors",
+   "Reducing all costs"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 2,
+  "q": "Force Field Analysis examines:\", phase:\"Improve",
+  "opts": [
+   "Physical forces only",
+   "Forces driving and restraining change",
+   "Employee strength",
+   "Market forces only"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 2,
+  "q": "Impact-Effort Matrix is used to:\", phase:\"Improve",
+  "opts": [
+   "Calculate ROI",
+   "Prioritise solutions based on impact and effort",
+   "Measure time",
+   "Analyse data"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 2,
+  "q": "Change management is important because:\", phase:\"Improve",
+  "opts": [
+   "It eliminates resistance",
+   "It helps people adapt to new processes",
+   "It is required by Six Sigma",
+   "It reduces cost"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 2,
+  "q": "Training is part of which phase?\", phase:\"Improve",
+  "opts": [
+   "Only Define",
+   "Only Improve",
+   "Multiple phases",
+   "Only Control"
+  ],
+  "correct": 2,
+  "phase": "Improve"
+ },
+ {
+  "exam": 2,
+  "q": "Stakeholder analysis identifies:\", phase:\"Improve",
+  "opts": [
+   "Only customers",
+   "All parties affected by the project",
+   "Only employees",
+   "Only suppliers"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 2,
+  "q": "Standard Work means:\", phase:\"Improve",
+  "opts": [
+   "Documented best practice procedures",
+   "Average performance",
+   "Minimum requirements",
+   "Management directives"
+  ],
+  "correct": 0,
+  "phase": "Improve"
+ },
+ {
+  "exam": 2,
+  "q": "Control charts monitor:\", phase:\"Control",
+  "opts": [
+   "Project costs",
+   "Process performance over time",
+   "Customer satisfaction only",
+   "Employee attendance"
+  ],
+  "correct": 1,
+  "phase": "Control"
+ },
+ {
+  "exam": 2,
+  "q": "UCL and LCL in control charts stand for:\", phase:\"Control",
+  "opts": [
+   "Upper Cost Limit and Lower Cost Limit",
+   "Upper Control Limit and Lower Control Limit",
+   "Ultimate Capability Level and Lowest Capability Level",
+   "Upper Customer Limit and Lower Customer Limit"
+  ],
+  "correct": 1,
+  "phase": "Control"
+ },
+ {
+  "exam": 2,
+  "q": "A process is out of control when:\", phase:\"Control",
+  "opts": [
+   "Points fall within control limits",
+   "Points fall outside control limits or show non-random patterns",
+   "Mean equals target",
+   "Capability is high"
+  ],
+  "correct": 1,
+  "phase": "Control"
+ },
+ {
+  "exam": 2,
+  "q": "Kanban is a Lean tool used for:\", phase:\"Control",
+  "opts": [
+   "Statistical analysis",
+   "Inventory and workflow management",
+   "Employee evaluation",
+   "Financial planning"
+  ],
+  "correct": 1,
+  "phase": "Control"
+ },
+ {
+  "exam": 2,
+  "q": "The first 'S' in 5S (Sort/Seiri) means:\", phase:\"Control",
+  "opts": [
+   "Organise everything",
+   "Separate needed from unneeded items",
+   "Clean the workspace",
+   "Standardise procedures"
+  ],
+  "correct": 1,
+  "phase": "Control"
+ },
+ {
+  "exam": 2,
+  "q": "Standardise is which 'S' in 5S?\", phase:\"Control",
+  "opts": [
+   "First",
+   "Second",
+   "Third",
+   "Fourth"
+  ],
+  "correct": 3,
+  "phase": "Control"
+ },
+ {
+  "exam": 2,
+  "q": "Response plans in a Control Plan specify:\", phase:\"Control",
+  "opts": [
+   "How to identify problems",
+   "What actions to take when problems occur",
+   "How to collect data",
+   "Who to blame"
+  ],
+  "correct": 1,
+  "phase": "Control"
+ },
+ {
+  "exam": 3,
+  "q": "Six Sigma methodology focuses on:\", phase:\"Define",
+  "opts": [
+   "Increasing variation",
+   "Reducing variation",
+   "Ignoring customer needs",
+   "Maximising inventory"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 3,
+  "q": "The primary metric in a Six Sigma project:\", phase:\"Define",
+  "opts": [
+   "Measures the main output or Y",
+   "Is always financial",
+   "Is optional",
+   "Measures only time"
+  ],
+  "correct": 0,
+  "phase": "Define"
+ },
+ {
+  "exam": 3,
+  "q": "Secondary metrics:\", phase:\"Define",
+  "opts": [
+   "Are more important than primary metrics",
+   "Measure additional outputs that may be impacted",
+   "Are not necessary",
+   "Only measure cost"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 3,
+  "q": "Green Belts typically:\", phase:\"Define",
+  "opts": [
+   "Work full-time on projects",
+   "Work on projects part-time within their functional area",
+   "Only provide training",
+   "Do not work on projects"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 3,
+  "q": "Black Belts typically complete how many projects per year?\", phase:\"Define",
+  "opts": [
+   "1–2",
+   "4–6",
+   "10–12",
+   "20+"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 3,
+  "q": "A Process Owner is responsible for:\", phase:\"Define",
+  "opts": [
+   "Only cost control",
+   "The ongoing performance of a process",
+   "Only data collection",
+   "Only training"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 3,
+  "q": "Problem Statement should be:\", phase:\"Define",
+  "opts": [
+   "Solution-focused",
+   "Problem-focused without assuming solutions",
+   "As long as possible",
+   "Written by one person only"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 3,
+  "q": "Which of the following is a characteristic of a good Problem Statement?\", phase:\"Define",
+  "opts": [
+   "Includes the solution",
+   "Is measurable and specific",
+   "Is vague and general",
+   "Blames individuals"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 3,
+  "q": "Value-added activities:\", phase:\"Define",
+  "opts": [
+   "Are any activities that keep people busy",
+   "Transform the product in ways customers will pay for",
+   "Should be minimised",
+   "Include all inspection"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 3,
+  "q": "Non-value-added activities:\", phase:\"Define",
+  "opts": [
+   "Always add cost without customer value",
+   "Should all be eliminated immediately",
+   "Are necessary waste",
+   "Both A and C"
+  ],
+  "correct": 3,
+  "phase": "Define"
+ },
+ {
+  "exam": 3,
+  "q": "Cycle time is:\", phase:\"Define",
+  "opts": [
+   "Time to complete one unit",
+   "Total time from start to finish of the entire process",
+   "Only value-added time",
+   "Break time"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 3,
+  "q": "Takt time represents:\", phase:\"Define",
+  "opts": [
+   "The rate at which customers demand product",
+   "The fastest possible production rate",
+   "Break time",
+   "Waste time"
+  ],
+  "correct": 0,
+  "phase": "Define"
+ },
+ {
+  "exam": 3,
+  "q": "The Define phase ends when:\", phase:\"Define",
+  "opts": [
+   "Project is implemented",
+   "Project charter is approved and team is formed",
+   "Data is collected",
+   "Root causes are identified"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 3,
+  "q": "Archimedes' principle about leverage relates to Six Sigma by:\", phase:\"Define",
+  "opts": [
+   "Focusing on the vital few for maximum impact",
+   "Using heavy tools",
+   "Working harder, not smarter",
+   "Collecting more data"
+  ],
+  "correct": 0,
+  "phase": "Define"
+ },
+ {
+  "exam": 3,
+  "q": "CTQ requirements should be:\", phase:\"Define",
+  "opts": [
+   "Vague and flexible",
+   "Specific and measurable",
+   "Impossible to achieve",
+   "Based on internal opinions only"
+  ],
+  "correct": 1,
+  "phase": "Define"
+ },
+ {
+  "exam": 3,
+  "q": "Common cause variation:\", phase:\"Measure",
+  "opts": [
+   "Is unpredictable and sporadic",
+   "Is inherent in the process",
+   "Should be reacted to immediately",
+   "Is always assignable"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 3,
+  "q": "Special cause variation:\", phase:\"Measure",
+  "opts": [
+   "Is inherent in the process",
+   "Is predictable",
+   "Is assignable to specific factors",
+   "Cannot be identified"
+  ],
+  "correct": 2,
+  "phase": "Measure"
+ },
+ {
+  "exam": 3,
+  "q": "A process with only common cause variation is:\", phase:\"Measure",
+  "opts": [
+   "Out of control",
+   "In statistical control",
+   "Incapable",
+   "Defective"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 3,
+  "q": "Precision in measurement refers to:\", phase:\"Measure",
+  "opts": [
+   "Closeness to the true value",
+   "Consistency of repeated measurements",
+   "Speed of measurement",
+   "Cost of measurement"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 3,
+  "q": "Accuracy in measurement refers to:\", phase:\"Measure",
+  "opts": [
+   "Consistency of repeated measurements",
+   "Closeness to the true value",
+   "Number of measurements",
+   "Time to measure"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 3,
+  "q": "Bias in a measurement system indicates:\", phase:\"Measure",
+  "opts": [
+   "Perfect accuracy",
+   "Systematic error",
+   "Random error only",
+   "No error"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 3,
+  "q": "Linearity in MSA refers to:\", phase:\"Measure",
+  "opts": [
+   "Straight process flow",
+   "Consistency of bias across the measurement range",
+   "Linear regression",
+   "Control chart patterns"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 3,
+  "q": "Stability in MSA means:\", phase:\"Measure",
+  "opts": [
+   "Consistent measurement over time",
+   "The measurement never changes",
+   "High variation",
+   "Low precision"
+  ],
+  "correct": 0,
+  "phase": "Measure"
+ },
+ {
+  "exam": 3,
+  "q": "What percentage of total variation should the measurement system contribute for an acceptable system?\", phase:\"Measure",
+  "opts": [
+   "50%",
+   "30%",
+   "Less than 10%",
+   "100%"
+  ],
+  "correct": 2,
+  "phase": "Measure"
+ },
+ {
+  "exam": 3,
+  "q": "Entitlement refers to:\", phase:\"Measure",
+  "opts": [
+   "Customer demands",
+   "Best demonstrated process performance",
+   "Legal requirements",
+   "Minimum standards"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 3,
+  "q": "Process capability analysis requires:\", phase:\"Measure",
+  "opts": [
+   "Unstable process",
+   "Stable process",
+   "No data",
+   "Subjective opinions"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 3,
+  "q": "Pp and Ppk differ from Cp and Cpk in that they measure:\", phase:\"Measure",
+  "opts": [
+   "Short-term capability",
+   "Long-term capability",
+   "Customer satisfaction",
+   "Cost"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 3,
+  "q": "Six Sigma performance level represents:\", phase:\"Measure",
+  "opts": [
+   "1,000 defects per million opportunities",
+   "6,210 defects per million opportunities",
+   "3.4 defects per million opportunities",
+   "Zero defects"
+  ],
+  "correct": 2,
+  "phase": "Measure"
+ },
+ {
+  "exam": 3,
+  "q": "The target value in specifications is:\", phase:\"Measure",
+  "opts": [
+   "Always the midpoint",
+   "The ideal or desired value",
+   "Not important",
+   "Always zero"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 3,
+  "q": "Operational definitions ensure:\", phase:\"Measure",
+  "opts": [
+   "Processes run faster",
+   "Everyone measures the same way",
+   "Cost reduction",
+   "More variation"
+  ],
+  "correct": 1,
+  "phase": "Measure"
+ },
+ {
+  "exam": 3,
+  "q": "Data stratification helps:\", phase:\"Analyze",
+  "opts": [
+   "Combine all variations",
+   "Identify patterns by grouping similar data",
+   "Eliminate data",
+   "Increase sample size"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 3,
+  "q": "Multi-vari analysis examines:\", phase:\"Analyze",
+  "opts": [
+   "Single variables only",
+   "Multiple sources of variation",
+   "Only time-based variation",
+   "Only spatial variation"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 3,
+  "q": "Positional variation refers to:\", phase:\"Analyze",
+  "opts": [
+   "Variation over time",
+   "Variation within a single unit or batch",
+   "Variation between operators",
+   "Variation between suppliers"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 3,
+  "q": "Cyclical variation refers to:\", phase:\"Analyze",
+  "opts": [
+   "Variation within units",
+   "Variation over time in a repeating pattern",
+   "Random variation",
+   "No variation"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 3,
+  "q": "Temporal variation refers to:\", phase:\"Analyze",
+  "opts": [
+   "Variation within units",
+   "Variation over time",
+   "Variation between units",
+   "Temperature variation"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 3,
+  "q": "Confidence interval provides:\", phase:\"Analyze",
+  "opts": [
+   "Exact value of the population parameter",
+   "Range where population parameter likely falls",
+   "Number of samples needed",
+   "Control limits"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 3,
+  "q": "Sample size affects:\", phase:\"Analyze",
+  "opts": [
+   "Only cost",
+   "Confidence and precision of estimates",
+   "Nothing",
+   "Only time"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 3,
+  "q": "Outliers are:\", phase:\"Analyze",
+  "opts": [
+   "Always measurement errors",
+   "Data points significantly different from others",
+   "Always special causes",
+   "Should always be removed"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 3,
+  "q": "A run chart displays:\", phase:\"Analyze",
+  "opts": [
+   "Frequency distribution",
+   "Data over time",
+   "Correlation",
+   "Categorical data"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 3,
+  "q": "In a Pareto analysis, the vital few are:\", phase:\"Analyze",
+  "opts": [
+   "All causes",
+   "The most significant contributors",
+   "The least significant contributors",
+   "Random causes"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 3,
+  "q": "Regression analysis is used to:\", phase:\"Analyze",
+  "opts": [
+   "Go backward in time",
+   "Predict one variable based on another",
+   "Count defects",
+   "Create process maps"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 3,
+  "q": "R-squared in regression indicates:\", phase:\"Analyze",
+  "opts": [
+   "Sample size",
+   "Proportion of variation explained by the model",
+   "Number of variables",
+   "Cost savings"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 3,
+  "q": "Residual analysis examines:\", phase:\"Analyze",
+  "opts": [
+   "Leftover materials",
+   "Differences between actual and predicted values",
+   "Employee performance",
+   "Financial residuals"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 3,
+  "q": "Statistical process control focuses on:\", phase:\"Analyze",
+  "opts": [
+   "Firefighting",
+   "Preventing problems through monitoring",
+   "Reacting to every variation",
+   "Eliminating all variation"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 3,
+  "q": "Data collection should be:\", phase:\"Analyze",
+  "opts": [
+   "Random and unplanned",
+   "Planned and systematic",
+   "Optional",
+   "Done only once"
+  ],
+  "correct": 1,
+  "phase": "Analyze"
+ },
+ {
+  "exam": 3,
+  "q": "Solution selection criteria should include:\", phase:\"Improve",
+  "opts": [
+   "Only cost",
+   "Effectiveness, feasibility, cost, and time",
+   "Only time",
+   "Only ease"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 3,
+  "q": "Failure Mode Effects Analysis (FMEA) in Improve phase:\", phase:\"Improve",
+  "opts": [
+   "Is not needed",
+   "Evaluates potential failures of proposed solutions",
+   "Only looks at current process",
+   "Replaces pilot testing"
+  ],
+  "correct": 1,
+  "phase": ", phase:"
+ },
+ {
+  "exam": 3,
+  "q": "Implementation plan should include:\", phase:\"Improve",
+  "opts": [
+   "Only start date",
+   "Tasks, responsibilities, timeline, and resources",
+   "Only who is responsible",
+   "General ideas only"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 3,
+  "q": "Communication during implementation should be:\", phase:\"Improve",
+  "opts": [
+   "Minimal",
+   "Frequent and clear",
+   "Only to management",
+   "Only at the end"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 3,
+  "q": "Resistance to change can be reduced by:\", phase:\"Improve",
+  "opts": [
+   "Forcing compliance",
+   "Involving stakeholders and communicating benefits",
+   "Ignoring concerns",
+   "Keeping changes secret"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 3,
+  "q": "Process documentation should:\", phase:\"Improve",
+  "opts": [
+   "Be as complex as possible",
+   "Clearly describe the improved process",
+   "Be kept secret",
+   "Never be updated"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 3,
+  "q": "Before and after comparison shows:\", phase:\"Improve",
+  "opts": [
+   "Only current state",
+   "Improvement achieved",
+   "Nothing useful",
+   "Only future state"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 3,
+  "q": "What is the purpose of a pilot test?\", phase:\"Improve",
+  "opts": [
+   "To eliminate all risk",
+   "To test on small scale before full rollout",
+   "To delay implementation",
+   "To increase cost"
+  ],
+  "correct": 1,
+  "phase": "Improve"
+ },
+ {
+  "exam": 3,
+  "q": "Statistical Process Control (SPC) uses:\", phase:\"Control",
+  "opts": [
+   "Only financial data",
+   "Control charts to monitor processes",
+   "Only customer surveys",
+   "Only supplier data"
+  ],
+  "correct": 1,
+  "phase": "Control"
+ },
+ {
+  "exam": 3,
+  "q": "A run of 7 consecutive points on one side of the centre line indicates:\", phase:\"Control",
+  "opts": [
+   "Normal variation",
+   "Possible special cause",
+   "Perfect process",
+   "No concern"
+  ],
+  "correct": 1,
+  "phase": "Control"
+ },
+ {
+  "exam": 3,
+  "q": "Process capability should be:\", phase:\"Control",
+  "opts": [
+   "Checked only once",
+   "Monitored regularly",
+   "Ignored after Control phase",
+   "Only measured initially"
+  ],
+  "correct": 1,
+  "phase": "Control"
+ },
+ {
+  "exam": 3,
+  "q": "Visual management makes:\", phase:\"Control",
+  "opts": [
+   "Processes more complex",
+   "Performance and issues visible at a glance",
+   "More paperwork",
+   "Processes slower"
+  ],
+  "correct": 1,
+  "phase": "Control"
+ },
+ {
+  "exam": 3,
+  "q": "Standardised work instructions should be:\", phase:\"Control",
+  "opts": [
+   "Vague and general",
+   "Clear, detailed, and visual",
+   "Kept from operators",
+   "Written in technical language only"
+  ],
+  "correct": 1,
+  "phase": "Control"
+ },
+ {
+  "exam": 3,
+  "q": "Project closure includes:\", phase:\"Control",
+  "opts": [
+   "Only financial review",
+   "Documentation, lessons learned, and celebration",
+   "Blaming people for problems",
+   "Hiding problems"
+  ],
+  "correct": 1,
+  "phase": "Control"
+ },
+ {
+  "exam": 3,
+  "q": "Continuous improvement means:\", phase:\"Control",
+  "opts": [
+   "Making changes constantly without data",
+   "Ongoing effort to improve products, services, or processes",
+   "Stopping after one project",
+   "Only management responsibility"
+  ],
+  "correct": 1,
+  "phase": "Control"
+ }
+]
